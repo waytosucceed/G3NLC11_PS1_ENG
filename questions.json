@@ -1,0 +1,165 @@
+{
+  "heading": "Diphthongs (ai and ay)",
+  "topics": [
+    {
+      "heading": "Diphthongs (ai and ay)",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "Fill in the blank with the correct diphthong to complete the spelling: B__T",
+    "questionSound": "./assests/sounds/bait.mp3",
+    "options": [{ "text": "ai" }, { "text": "ay" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": "Hear the word and identify the correct diphthong.",
+    "questionSound": "./assests/sounds/spray.mp3",
+    "options": [{ "text": "ai" }, { "text": "ay" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": "Fill in the blank with the correct diphthong to complete the spelling: F__THFUL",
+    "questionSound": "./assests/sounds/faithful.mp3",
+    "options": [{ "text": "ai" }, { "text": "ay" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "Hear the word and identify the correct diphthong.",
+    "questionSound": "./assests/sounds/clay.mp3",
+    "options": [{ "text": "ai" }, { "text": "ay" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "Fill in the blank with the correct diphthong to complete the spelling: DISPL__",
+    "questionSound": "./assests/sounds/display.mp3",
+    "options": [{ "text": "ay" }, { "text": "ai" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": "Hear the word and identify the correct diphthong.",
+    "questionSound": "./assests/sounds/trail.mp3",
+    "options": [{ "text": "ai" }, { "text": "ay" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": "Hear the word and identify the correct diphthong.",
+    "questionSound": "./assests/sounds/sunday.mp3",
+    "options": [{ "text": "ai" }, { "text": "ay" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": "Fill in the blank with the correct diphthong to complete the spelling: TR__N",
+    "questionSound": "./assests/sounds/train.mp3",
+    "options": [{ "text": "ai" }, { "text": "ay" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": "Hear the word and identify the correct diphthong.",
+    "questionSound": "./assests/sounds/chain.mp3",
+    "options": [{ "text": "ai" }, { "text": "ay" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": "Fill in the blank with the correct diphthong to complete the spelling: SPR__",
+    "questionSound": "./assests/sounds/spray.mp3",
+    "options": [{ "text": "ay" }, { "text": "ai" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": "Hear the word and identify the correct diphthong.",
+    "questionSound": "./assests/sounds/snail.mp3",
+    "options": [{ "text": "ai" }, { "text": "ay" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": "Hear the word and identify the correct diphthong.",
+    "questionSound": "./assests/sounds/holiday.mp3",
+    "options": [{ "text": "ai" }, { "text": "ay" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": "Hear the word and identify the correct diphthong.",
+    "questionSound": "./assests/sounds/paint.mp3",
+    "options": [{ "text": "ai" }, { "text": "ay" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": "Hear the word and identify the correct diphthong.",
+    "questionSound": "./assests/sounds/claim.mp3",
+    "options": [{ "text": "ai" }, { "text": "ay" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": "Hear the word and identify the correct diphthong.",
+    "questionSound": "./assests/sounds/delay.mp3",
+    "options": [{ "text": "ai" }, { "text": "ay" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": "Hear the word and identify the correct diphthong.",
+    "questionSound": "./assests/sounds/stay.mp3",
+    "options": [{ "text": "ai" }, { "text": "ay" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": "Fill in the blank with the correct diphthong to complete the word: R__N",
+    "questionSound": "./assests/sounds/rain.mp3",
+    "options": [{ "text": "ay" }, { "text": "ai" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "question": "Fill in the blank with the correct diphthong to complete the word: STR__T",
+    "questionSound": "./assests/sounds/straight.mp3",
+    "options": [{ "text": "ay" }, { "text": "ai" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": "Fill in the blank with the correct diphthong to complete the word: CR__ON",
+    "questionSound": "./assests/sounds/crayon.mp3",
+    "options": [{ "text": "ay" }, { "text": "ai" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": "Fill in the blank with the correct diphthong to complete the word: H__L",
+    "questionSound": "./assests/sounds/hail.mp3",
+    "options": [{ "text": "ay" }, { "text": "ai" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 21,
+    "question": "What does “pail” mean?",
+    "questionSound": "",
+    "options": [{ "text": "A type of shoe" }, { "text": "A bucket used to carry liquids" }, { "text": "A small ball" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": "What does “hail” mean?",
+    "questionSound": "",
+    "options": [{ "text": "A type of flower" }, { "text": "Small balls of ice that fall from the sky during a storm" }, { "text": "A boat on the sea rolling" }],
+    "answer": 1
+  }
+]
+    
+    }
+  ]
+}
